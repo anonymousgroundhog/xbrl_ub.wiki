@@ -14,7 +14,7 @@ This file can be found at [link](https://github.com/anonymousgroundhog/xbrl_ub/b
 You must edit this file in either Notepad or an equivalent text editor. 
 
 In this file, you must put your xbrl email address on line 4 and replace `username@buffalo.edu` with your email.
-Next, on line x, `password`, you must put the password for your account in the empty quotations.
+Next, on line 5, `password`, you must put the password for your account in the empty quotations.
 
 Next, on line 2, `client_id`, you must put the client ID within the empty quotations.
 Also, on line 3, `client_secret`, you will do the same for the client secret.
