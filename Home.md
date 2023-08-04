@@ -6,10 +6,12 @@ To use the XBRL API, you must create a credential by going to [Link](https://xbr
 
 Note the `Client ID` and `Client Secret`.
 
-# Post Setup
+# Preliminary Setup
 To follow the rest of this tutorial, you must have a file named `login_cred.json`. 
 
 This file can be found at [link](https://github.com/anonymousgroundhog/xbrl_ub/blob/main/login_cred.json).
+
+You must edit this file in either Notepad or an equivalent text editor. 
 
 In this file, you must put your xbrl email address on line 4 and replace `username@buffalo.edu` with your email.
 Next, on line x, `password`, you must put the password for your account in the empty quotations.
