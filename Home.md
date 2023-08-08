@@ -1,4 +1,4 @@
-# Setting up your XBRL account
+# Setting up your XBRL US account
 Sign up for your account at [Signup Link](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fxbrl.us%2Fregister&data=05%7C01%7Cspsander%40g-mail.buffalo.edu%7C12207c2a7de04e76a4a808db8d31dcc2%7C96464a8af8ed40b199e25f6b50a20250%7C0%7C0%7C638259017512271064%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Czm%2BzS2P7x%2Fgp%2FcIgWgLG6Z3TiRyBQqQ6LDbPn5RrPI%3D&reserved=0)
 
 # Getting Started
@@ -13,7 +13,7 @@ This file can be found at [link](https://github.com/anonymousgroundhog/xbrl_ub/b
 
 You must edit this file in either Notepad or an equivalent text editor. 
 
-In this file, you must put your xbrl email address on line 4 and replace `username@buffalo.edu` with your email.
+In this file, you must put your XBRL US email address on line 4 and replace `username@buffalo.edu` with your email.
 Next, on line 5, `password`, you must put the password for your account in the empty quotations.
 
 Next, on line 2, `client_id`, you must put the client ID within the empty quotations.
@@ -21,7 +21,7 @@ Also, on line 3, `client_secret`, you will do the same for the client secret.
 
 This file must be uploaded to the google collab environment whenever you interact with the Python code you are about to generate.
 This can be accomplished by clicking on `Files` in the left ribbon and dragging the file onto the `Files` region.
-# Gathering XBRL Data
+# Gathering XBRL US Data
 To interact with XBRL, you will need to use Python. 
 
 I suggest using Google Colab. 
@@ -50,7 +50,7 @@ import numpy as np
 import getpass 
 ```
 ## Authentication
-You will need some authentication to interact with the XBRL data. This can be accomplished by using the following code:
+You will need some authentication to interact with the XBRL US data. This can be accomplished by using the following code:
 ```python
 CREDENTIAL_TYPE = 'LOCAL'
 # the following code generates an access token for XBRL US API
