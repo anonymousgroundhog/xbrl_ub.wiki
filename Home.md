@@ -21,7 +21,7 @@ Also, on line 3, `client_secret`, you will do the same for the client secret.
 
 This file must be uploaded to the google collab environment whenever you interact with the Python code you are about to generate.
 This can be accomplished by clicking on `Files` in the left ribbon and dragging the file onto the `Files` region.
-# Gathering XBRL US Data
+# Gathering XBRL Data through XBRL US
 To interact with XBRL, you will need to use Python. 
 
 I suggest using Google Colab. 
